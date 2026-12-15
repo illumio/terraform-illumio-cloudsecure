@@ -135,7 +135,7 @@ variable "openshift_worker_node_cidrs" {
 }
 
 variable "operator_namespace" {
-  description = "The k8s namespace where cloud-operator is to be deployed into."
+  description = "The k8s namespace where cloud-operator is to be deployed."
   type        = string
   default     = "illumio-cloud"
   validation {
